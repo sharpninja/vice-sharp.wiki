@@ -10,8 +10,12 @@
 - Getting Started
   - [Project Overview](Project-Overview)
   - [User Guide](User-Guide)
+  - [Flash Cart Image Builder](Flash-Cart-Builder)
   - [Migrating from Classic VICE](VICE-Migration)
   - [ROM Setup and Legal Sources](ROM-Setup)
+  - [Privacy Policy](Privacy-Policy)
+  - [RomM Library](RomM-Library)
+  - [Avalonia Desktop](Avalonia-Desktop)
 - Architecture
   - [Architecture](Architecture)
   - [Public API Reference](Public-API)
@@ -19,6 +23,7 @@
   - [Video and Audio Decoupling](Video-Audio-Decoupling)
   - [State Window (Design Proposal)](State-Window)
   - [Iteration Roadmap](Iteration-Roadmap)
+  - [VIC-20 vs VICE Implementation Audit](VIC20-vs-VICE-Audit)
   - [AI Code and Project Review (aiUnit)](AI-Review)
   - [Registry of Lore](Registry-of-Lore)
 - Requirements
@@ -29,7 +34,16 @@
   - [x64sc Requirement Coverage](X64sc-Requirement-Coverage)
   - [Classic VICE Edge-Case TR Backfill](Classic-VICE-Edge-Case-TR-Backfill)
   - [VICE Source Manifest](VICE-Source-Manifest)
+  - [VIC-20 Functional Requirements](FR-VIC20)
+  - [VIC-20 Technical Requirements](TR-VIC20)
+  - [RomM Security Requirements](TR-RomM-Security)
+  - [Host-owned PRG Memory Load](TR-Host-Prg)
 - Reference
   - [Ad-Hoc Machine Architecture YAML Schema (v1)](Machine-Architecture-Schema)
   - [Cross-Platform UI Wireframes](Cross-Platform-Wireframes)
   - [Desktop UI Reference (Windows, Avalonia)](Desktop-Windows-UI)
+  - [RomM Desktop Validation](RomM-Desktop-Validation)
+  - [Documentation Index](Documentation-Index)
+- Current Plans
+  - [Immutable Native VICE Remediation Plan](Plan-Immutable-Native-VICE)
+  - [Native VICE VSF Lockstep Plan](Plan-Native-VICE-VSF-Lockstep)
